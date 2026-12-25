@@ -13,7 +13,7 @@ Run from the top folder of the repository:
 profile.txt has one line for each record on the Google Scholar profile, with five fields:
   citations|year|title|numbers|venue
 "numbers" are the ones after "cites=" in the link on the citation count: several are separated by commas, and a record
-with 0 citations has none. "venue" is the line under the authors.
+with 0 citations has none. They may be written in groups, as in 14509_19185. "venue" is the line under the authors.
 
 The CV can be the Word file, or its text (a .txt, or the .json that the Dropbox connector saves).
 
@@ -82,11 +82,11 @@ def read_profile(path):
         p = line.rstrip("\n").split("|")
         if len(p) < 4:
             sys.exit(f"{path}, line {n}: expected citations|year|title|numbers")
-        k = next((i for i in range(3, len(p)) if re.fullmatch(r"[\d,\s]*", p[i])), None)
+        k = next((i for i in range(3, len(p)) if re.fullmatch(r"[\d_,\s]*", p[i])), None)
         if k is None:
             sys.exit(f"{path}, line {n}: the fourth field should hold the numbers after cites=, or nothing")
         rows.append({"cites": int(p[0].replace(",", "") or 0), "year": p[1].strip(), "title": "|".join(p[2:k]).strip(),
-                     "ids": [x for x in re.split(r"[,\s]+", p[k]) if x], "venue": "|".join(p[k + 1:]).strip(), "used": None})
+                     "ids": [x for x in re.split(r"[,\s]+", p[k].replace("_", "")) if x], "venue": "|".join(p[k + 1:]).strip(), "used": None})
     return rows
 
 
