@@ -62,7 +62,7 @@
 - heading: "Books and Book-Length Articles"
   items:
   - text: "EM Airoldi. <i>Elements of Statistical Network Analysis</i>. Under contract with Cambridge University Press."
-  - text: "G Csardi, T Nepusz, EM Airoldi. <i>Statistical Network Analysis with iGraph</i>. Under contract with Springer. Expected completion in mid 2024. (Current draft 290pp.)"
+  - text: "G Csardi, T Nepusz, EM Airoldi. <i>Statistical Network Analysis with iGraph</i>. Under contract with Springer. (Current draft 290pp.)"
     work: "Statistical Network Analysis with igraph"
   - text: "EM Airoldi, editor. <i>Handbook of Statistical Network Analysis</i>. CRC Press, 2024."
   - text: "EM Airoldi, DM Blei, EA Erosheva, SE Fienberg, editors. <i>Handbook of Mixed Membership Models and Their Applications</i>. CRC Press, 2014."

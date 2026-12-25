@@ -228,6 +228,7 @@ SECTIONS = [("Pre-prints and working papers", "Pre-prints"), ("EDITED BOOKS AND 
             ("Published articles", "Selected Refereed Publications"), ("OTHER SCHOLARLY WRITINGS", "Other Scholarly Writings"),
             ("PATENTS", "Patents"), ("OPEN-SOURCE SOFTWARE", "Open-Source Software")]
 INSIDE = ("Discussions", "Technical reports", "Dissertations")
+OFF_PAGE = re.compile(r"\s*Expected completion in [^.]*\.")  # sentences of the CV that stay off /research/
 
 
 def cv_sections(path):
@@ -350,7 +351,7 @@ def cmd_research(path):
         out += ["", "- heading: " + json.dumps(heading, ensure_ascii=False), "  items:"]
         linked = 0
         for k, (text, parts) in enumerate(lines):
-            out.append("  - text: " + json.dumps(markup(parts, names), ensure_ascii=False))
+            out.append("  - text: " + json.dumps(OFF_PAGE.sub("", markup(parts, names)), ensure_ascii=False))
             w = found.get((name, k))
             if w:
                 out.append("    work: " + json.dumps(w["title"], ensure_ascii=False))
@@ -389,7 +390,7 @@ def cmd_cv(path):
         here, there = {bare(t) for t in page}, {}
         for name, _ in SECTIONS:
             for t, _ in cv.get(name, []):
-                t = re.sub(r"^\d+\.\s*", "", t)
+                t = OFF_PAGE.sub("", re.sub(r"^\d+\.\s*", "", t))
                 there[bare(t)] = t
         a = [t for k, t in there.items() if k not in here]
         b = [re.sub(r"<[^>]+>", "", t) for t in page if bare(t) not in there]
