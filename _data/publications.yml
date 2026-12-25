@@ -1,0 +1,1650 @@
+# The publication list behind /pubarchive/ (and /research/). One entry per work.
+# title: as published. venue/details/authors: as shown on the page. cites and scholar: from the Google Scholar profile.
+# pdf: file name in /files/pubs/, or a full path. link: where the title goes when it should not go to Scholar. appendix: web appendix, ours (/files/appendices/) or the publisher's page. code: optional.
+# The page sorts by year, then by citations; the order here does not matter.
+
+- title: "Educational intervention can rewire village social networks"
+  authors: "M Papamichalis, L Forastiere, EM Airoldi, NA Christakis"
+  venue: "Nature"
+  details: "659 (8139), 113-120, 2026"
+  year: 2026
+  cites: 4
+  scholar: "12303670588353356586"
+  pdf: "r126_PapamichalisForastiereAiroldiChristakis_2026.pdf"
+  appendix: "/files/appendices/r126_PapamichalisForastiereAiroldiChristakis_2026_appendix.pdf"
+
+- title: "FlowSDR: Sufficient dimension reduction via conditional normalizing flows"
+  authors: "Y Dong, K McAlinn, E Airoldi, L Li"
+  venue: "arXiv preprint"
+  details: "2606.01346, 2026"
+  year: 2026
+  cites: 1
+  scholar: "9738718253933464579"
+  pdf: "tr035_DongMcAlinnAiroldiLi_2026.pdf"
+
+- title: "Dynamic causal inference with time series data"
+  authors: "T Schaffe-Odeleye, K Takanashi, V Karwa, EM Airoldi, K McAlinn"
+  venue: "arXiv preprint"
+  details: "2602.00836, 2026"
+  year: 2026
+  cites: 1
+  scholar: "12669153685096635287"
+  pdf: "tr034_SchaffeOdeleyeTakanashiKarwaAiroldiMcAlinn_2026.pdf"
+
+- title: "Average versus expected causal effects under interference: Modeling assumptions and estimation bottlenecks"
+  authors: "V Karwa, EM Airoldi, DB Rubin"
+  venue: "arXiv preprint"
+  details: "2611.12690, 2026"
+  year: 2026
+  cites: 0
+  scholar: ""
+  pdf: "tr037_KarwaAiroldiRubin_2026.pdf"
+
+- title: "Minimax designs and estimators for causal inference under network interference"
+  authors: "V Karwa, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "2611.08560, 2026"
+  year: 2026
+  cites: 0
+  scholar: ""
+  pdf: "tr036_KarwaAiroldi_2026.pdf"
+
+- title: "Gut microbiome strain-sharing within isolated village social networks"
+  authors: "F Beghini, J Pullman, M Alexander, SV Shridhar, D Prinster, A Singh et al."
+  venue: "Nature"
+  details: "637 (8044), 167-175, 2025"
+  year: 2025
+  cites: 75
+  scholar: "344410577819677480"
+  pdf: "r123_BeghiniPullman-AiroldiChristakis_2025.pdf"
+  appendix: "https://pmc.ncbi.nlm.nih.gov/articles/PMC11666459/#_adsm93_"
+
+- title: "Transcriptome-wide mRNP condensation precedes stress granule formation and excludes new mRNAs"
+  authors: "H Glauninger, JAM Bard, CJW Hickernell, KM Velez, EM Airoldi, W Li et al."
+  venue: "Molecular Cell"
+  details: "85 (23), 4393-4409.e11, 2025"
+  year: 2025
+  cites: 35
+  scholar: "27317687768631907"
+  pdf: "r125_GlauningerBard-AiroldiWallaceDrummond_2025.pdf"
+  appendix: "https://pmc.ncbi.nlm.nih.gov/articles/PMC12668231/#_adsm93_"
+
+- title: "Estimating causal effects under non-individualistic treatments due to network entanglement"
+  authors: "P Toulis, A Volfovsky, EM Airoldi"
+  venue: "Biometrika"
+  details: "112 (1), asae041, 2025"
+  year: 2025
+  cites: 24
+  scholar: "2375617047939840721"
+  pdf: "r124_ToulisVolfovskyAiroldi_2025.pdf"
+  appendix: "/files/appendices/r124_ToulisVolfovskyAiroldi_2025_appendix.pdf"
+
+- title: "Inward and outward spillover effects of one unit's treatment on network neighbors under partial interference"
+  authors: "F Fang, EM Airoldi, L Forastiere"
+  venue: "arXiv preprint"
+  details: "2506.06615, 2025"
+  year: 2025
+  cites: 2
+  scholar: "1091036751169499042"
+  pdf: "tr032_FangAiroldiForastiere_2025.pdf"
+
+- title: "Multiplex networks provide structural pathways for social contagion in rural social networks"
+  authors: "Y Shi, E Airoldi, NA Christakis"
+  venue: "arXiv preprint"
+  details: "2510.18280, 2025"
+  year: 2025
+  cites: 2
+  scholar: "10021075024666866636"
+  pdf: "tr033_ShiAiroldiChristakis_2025.pdf"
+
+- title: "Sequential imputation under pattern-mixture models: Application in electronic health record data of COVID-19 patients"
+  authors: "H Zhou, R Yucel, RM Jones, E Airoldi"
+  venue: "APHA 2025 Annual Meeting and Expo"
+  details: "2025"
+  year: 2025
+  cites: 0
+  scholar: ""
+
+- title: "Induction of social contagion for diverse outcomes in structured experiments in isolated villages"
+  authors: "EM Airoldi, NA Christakis"
+  venue: "Science"
+  details: "384 (6695), eadi5147, 2024"
+  year: 2024
+  cites: 85
+  scholar: "11605829934077412342"
+  pdf: "r120_AiroldiChristakis_2024.pdf"
+  appendix: "/files/appendices/r120_AiroldiChristakis_2024_appendix.pdf"
+
+- title: "Latent space modeling of hypergraph data"
+  authors: "K Turnbull, S Lunagómez, C Nemeth, E Airoldi"
+  venue: "Journal of the American Statistical Association"
+  details: "119 (548), 2634-2646, 2024"
+  year: 2024
+  cites: 37
+  scholar: "5837725589803045041"
+  pdf: "r122_TurnbullLunagomezNemethAiroldi_2024.pdf"
+  appendix: "https://www.tandfonline.com/doi/suppl/10.1080/01621459.2023.2270750"
+
+- title: "Independent-set design of experiments for estimating treatment and spillover effects under network interference"
+  authors: "C Cai, X Zhang, EM Airoldi"
+  venue: "International Conference on Learning Representations (ICLR)"
+  details: "2024"
+  year: 2024
+  cites: 15
+  scholar: "16263186430106475068"
+  pdf: "r119_CaiZhangAiroldi_2024.pdf"
+
+- title: "Maternal and child health intervention to promote behaviour change: A population-level cluster-randomised controlled trial in Honduras"
+  authors: "W Oles, M Alexander, R Negron, J Nelson, E Iriarte, EM Airoldi et al."
+  venue: "BMJ Open"
+  details: "14 (6), e060784, 2024"
+  year: 2024
+  cites: 7
+  scholar: "5833474532309379196"
+  pdf: "r121_OlesAlexander-AiroldiChristakisForastiere_2024.pdf"
+  appendix: "/files/appendices/r121_OlesAlexander-AiroldiChristakisForastiere_2024_appendix.pdf"
+
+- title: "Bayesian causal synthesis for meta-inference on heterogeneous treatment effects"
+  authors: "S Sugasawa, K Takanashi, K McAlinn, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "2304.07726, 2023"
+  year: 2023
+  cites: 6
+  scholar: "3947586923881208558"
+  pdf: "tr030_SugasawaTakanashiMcAlinnAiroldi_2023.pdf"
+
+- title: "On the admissibility of Horvitz-Thompson estimator for estimating causal effects under network interference"
+  authors: "V Karwa, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "2312.01234, 2023"
+  year: 2023
+  cites: 5
+  scholar: "14289973938899935275"
+  pdf: "tr031_KarwaAiroldi_2023.pdf"
+
+- title: "Estimating the total treatment effect in randomized experiments with unknown network structure"
+  authors: "CL Yu, EM Airoldi, C Borgs, JT Chayes"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "119 (44), e2208975119, 2022"
+  year: 2022
+  cites: 98
+  scholar: "3232359373449577180"
+  pdf: "r118_YuAiroldiBorgsChayes_2022.pdf"
+  appendix: "https://www.pnas.org/doi/suppl/10.1073/pnas.2208975119/suppl_file/pnas.2208975119.sapp.pdf"
+
+- title: "Estimating causal effects under network interference with Bayesian generalized propensity scores"
+  authors: "L Forastiere, F Mealli, A Wu, EM Airoldi"
+  venue: "Journal of Machine Learning Research"
+  details: "23 (289), 1-61, 2022"
+  year: 2022
+  cites: 67
+  scholar: "9201707648165153228"
+  pdf: "r117_ForastiereMealliWuAiroldi_2022.pdf"
+
+- title: "Wrapped distributions on homogeneous Riemannian manifolds"
+  authors: "F Galaz-Garcia, M Papamichalis, K Turnbull, S Lunagómez, E Airoldi"
+  venue: "arXiv preprint"
+  details: "2204.09790, 2022"
+  year: 2022
+  cites: 14
+  scholar: "13419971278230736336"
+  pdf: "tr028_GalazGarciaPapamichalisTurnbullLunagomezAiroldi_2022.pdf"
+
+- title: "Optimizing randomized and deterministic saturation designs under interference"
+  authors: "C Cai, J Pouget-Abadie, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "2203.09682, 2022"
+  year: 2022
+  cites: 10
+  scholar: "2200436817698529056"
+  pdf: "tr029_CaiPougetAbadieAiroldi_2022.pdf"
+
+- title: "Identification and estimation of treatment and interference effects in observational studies on networks"
+  authors: "L Forastiere, EM Airoldi, F Mealli"
+  venue: "Journal of the American Statistical Association"
+  details: "116 (534), 901-918, 2021"
+  year: 2021
+  cites: 410
+  scholar: "17678568456304722261"
+  pdf: "r114_ForastiereAiroldiMealli_2020.pdf"
+  appendix: "/files/appendices/r114_ForastiereAiroldiMealli_2020_appendix.pdf"
+
+- title: "The proximal Robbins-Monro method"
+  authors: "P Toulis, T Horel, EM Airoldi"
+  venue: "Journal of the Royal Statistical Society: Series B (Statistical Methodology)"
+  details: "83 (1), 188-212, 2021"
+  year: 2021
+  cites: 83
+  scholar: "436804032440186036"
+  pdf: "r116_ToulisHorelAiroldi_2020.pdf"
+  appendix: "https://academic.oup.com/jrsssb/article/83/1/188/7050735#supplementary-data"
+
+- title: "Latent space network modelling with hyperbolic and spherical geometries"
+  authors: "M Papamichalis, K Turnbull, S Lunagómez, E Airoldi"
+  venue: "arXiv preprint"
+  details: "2109.03343, 2021"
+  year: 2021
+  cites: 9
+  scholar: "12580756759683388884"
+  pdf: "tr027_PapamichalisTurnbullLunagomezAiroldi_2021.pdf"
+
+- title: "Strengths and limitations of machine learning in surgical care"
+  authors: "RR Kelz, EM Airoldi, L Keele"
+  venue: "Journal of the American College of Surgeons"
+  details: "232 (6), 919-920, 2021"
+  year: 2021
+  cites: 4
+  scholar: "12207406091973811300"
+  pdf: "r127_KelzAiroldiKeele_2021.pdf"
+
+- title: "Estimating the conditional response time to a request for confidential data"
+  authors: "K Kenthapadi, SMD Ambler, EM Airoldi"
+  venue: "US Patent"
+  details: "10,970,644, 2021"
+  year: 2021
+  cites: 1
+  scholar: ""
+  pdf: "p003_KenthapadiAmblerAiroldi_2021.pdf"
+
+- title: "Impact of academic interaction networks on grades and jobs: Evidence from four-year university trajectories"
+  authors: "T Phan, D Ding, P Bhattacharya, E Airoldi"
+  venue: "Research Square preprint"
+  details: "rs-646237, 2021"
+  year: 2021
+  cites: 0
+  scholar: ""
+  pdf: "tr026_PhanDingBhattacharyaAiroldi_2021.pdf"
+
+- title: "Using data-driven hospital selection to accelerate path to health equity"
+  authors: "A Naik, C Finn, J Tong, S Syvyk, C Wirtalla, L Keele et al."
+  venue: "Journal of the American College of Surgeons"
+  details: "233 (5), S137-S138, 2021"
+  year: 2021
+  cites: 0
+  scholar: ""
+
+- title: "Stacking models for nearly optimal link prediction in complex networks"
+  authors: "A Ghasemian, H Hosseinmardi, A Galstyan, EM Airoldi, A Clauset"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "117 (38), 23393-23400, 2020"
+  year: 2020
+  cites: 223
+  scholar: "8033935244448787502"
+  pdf: "r116_Ghasemian-AiroldiClauset_2020.pdf"
+  appendix: "/files/appendices/r116_Ghasemian-AiroldiClauset_2020_appendix.pdf"
+
+- title: "Nonstandard conditionally specified models for nonignorable missing data"
+  authors: "AM Franks, EM Airoldi, DB Rubin"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "117 (32), 19045-19053, 2020"
+  year: 2020
+  cites: 35
+  scholar: "902637036610849927"
+  pdf: "r115_FranksAiroldiRubin_2020.pdf"
+  appendix: "/files/appendices/r115_FranksAiroldiRubin_2020_appendix.pdf"
+
+- title: "Causal inference with bipartite designs: A generalized propensity score approach"
+  authors: "N Doudchenko, M Zhang, Y Zhao, E Drynkin, E Airoldi, V Mirrokni et al."
+  venue: "arXiv preprint"
+  details: "2010.02108, 2020"
+  year: 2020
+  cites: 35
+  scholar: "475755566806692476"
+  pdf: "tr025_DoudchenkoZhang-AiroldiMirrokniPougetAbadie_2020.pdf"
+
+- title: "Intersection of the web-based vaping narrative with COVID-19: Topic modeling study"
+  authors: "K Janmohamed, AN Soale, L Forastiere, W Tang, Y Sha, J Demant et al."
+  venue: "Journal of Medical Internet Research"
+  details: "22 (10), e21743, 2020"
+  year: 2020
+  cites: 27
+  scholar: "5386761064193366848"
+  pdf: "r113_JanmohamedSoaleForastiere-AiroldiKumar_2020.pdf"
+
+- title: "Machine learning model for estimating confidential information response"
+  authors: "K Kenthapadi, SMD Ambler, EM Airoldi"
+  venue: "US Patent"
+  details: "10,558,923, 2020"
+  year: 2020
+  cites: 8
+  scholar: "12609606950749834653"
+  pdf: "p002_KenthapadiAmblerAiroldi_2020.pdf"
+
+- title: "Testing for arbitrary interference on experimentation platforms"
+  authors: "J Pouget-Abadie, G Saint-Jacques, M Saveski, W Duan, S Ghosh, Y Xu et al."
+  venue: "Biometrika"
+  details: "106 (4), 929–940, 2019"
+  year: 2019
+  cites: 77
+  scholar: "5852991419447947252"
+  pdf: "r112_POugetAbadie-GhoshXuAiroldi_2019.pdf"
+  appendix: "https://academic.oup.com/biomet/article/106/4/929/5578431#supplementary-data"
+
+- title: "The structure of negative social ties in rural village networks"
+  authors: "A Isakov, JH Fowler, EM Airoldi, NA Christakis"
+  venue: "Sociological Science"
+  details: "6, 197-218, 2019"
+  year: 2019
+  cites: 61
+  scholar: "9460781784844223057"
+  pdf: "r109_IsakovFowlerAiroldiChristakis_2019.pdf"
+  appendix: "/files/appendices/r109_IsakovFowlerAiroldiChristakis_2019_appendix.pdf"
+
+- title: "A coevolution model of network structure and user behavior: The case of content generation in online social networks"
+  authors: "P Bhattacharya, TQ Phan, X Bai, EM Airoldi"
+  venue: "Information Systems Research"
+  details: "30 (1), 117–132, 2019"
+  year: 2019
+  cites: 56
+  scholar: "13113197191362472562"
+  pdf: "r108_BatthacharyaPhanBaiAiroldi_2019.pdf"
+  appendix: "https://pubsonline.informs.org/doi/suppl/10.1287/isre.2018.0790"
+
+- title: "Quantifying Homologous Proteins and Proteoforms"
+  authors: "D Malioutov, T Chen, EM Airoldi, J Jaffe, B Budnik, N Slavov"
+  venue: "Molecular & Cellular Proteomics"
+  details: "18 (1), 162-168, 2019"
+  year: 2019
+  cites: 29
+  scholar: "15843228838542302039"
+  pdf: "r107_Malioutov-Airoldi-BudnikSlavov_2019.pdf"
+  appendix: "https://pmc.ncbi.nlm.nih.gov/articles/PMC6317479/#_adsm93_"
+
+- title: "Hybrid mixed-membership blockmodel for inference on realistic network interactions"
+  authors: "EK Kao, ST Smith, EM Airoldi"
+  venue: "IEEE Transactions on Network Science and Engineering"
+  details: "6 (3), 336-350, 2019"
+  year: 2019
+  cites: 21
+  scholar: "11735661185517471969"
+  pdf: "r110_KaoSmithAiroldi_2019.pdf"
+
+- title: "Effects of new media on eviction rates"
+  authors: "R Ruane, Y Vorotyntseva, S Kumar, EM Airoldi"
+  venue: "International Conference on Data Analytics"
+  details: "8, 55-56, 2019"
+  year: 2019
+  cites: 0
+  scholar: ""
+  pdf: "r111_RuaneVorotyntsevaKumarAiroldi_2019.pdf"
+
+- title: "Model-assisted design of experiments in the presence of network-correlated outcomes"
+  authors: "GW Basse, EM Airoldi"
+  venue: "Biometrika"
+  details: "105 (4), 849-858, 2018"
+  year: 2018
+  cites: 144
+  scholar: "5462945568410570180"
+  pdf: "r106_BasseAiroldi_2018.pdf"
+  appendix: "/files/appendices/r106_BasseAiroldi_2018_appendix.pdf"
+
+- title: "Limitations of design-based causal inference and A/B testing under arbitrary and network interference"
+  authors: "GW Basse, EM Airoldi"
+  venue: "Sociological Methodology"
+  details: "48 (1), 136-151, 2018"
+  year: 2018
+  cites: 91
+  scholar: "17810710105003517853"
+  pdf: "r103_BasseAiroldi_2018.pdf"
+
+- title: "A systematic investigation of classical causal inference strategies under mis-specification due to network interference"
+  authors: "V Karwa, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1810.08259, 2018"
+  year: 2018
+  cites: 52
+  scholar: "12800803866468147993"
+  pdf: "tr022_KarwaAiroldi_2018.pdf"
+
+- title: "Cyclic motifs in the Sardex monetary network"
+  authors: "G Iosifidis, Y Charette, EM Airoldi, G Littera, L Tassiulas, NA Christakis"
+  venue: "Nature Human Behaviour"
+  details: "2 (11), 822-829, 2018"
+  year: 2018
+  cites: 46
+  scholar: "18013331714956828000"
+  pdf: "r105_IosofidisCharetteAiroldi-Christakis_2018.pdf"
+  appendix: "/files/appendices/r105_IosofidisCharetteAiroldi-Christakis_2018_appendix.pdf"
+
+- title: "Optimizing cluster-based randomized experiments under monotonicity"
+  authors: "J Pouget-Abadie, V Mirrokni, DC Parkes, EM Airoldi"
+  venue: "ACM International Conference on Knowledge Discovery and Data Mining (KDD)"
+  details: "24, 2090-2099, 2018"
+  year: 2018
+  cites: 37
+  scholar: "16743442064579076912"
+  pdf: "r102_PougetAbadieMirrokniParkesAiroldi_2018.pdf"
+
+- title: "Estimating peer-influence effects under homophily: Randomized treatments and insights"
+  authors: "N Biswas, EM Airoldi"
+  venue: "International Workshop on Complex Networks"
+  details: "323-347, 2018"
+  year: 2018
+  cites: 7
+  scholar: "16958939181736018563"
+  pdf: "r101_BiswasAiroldi_2018.pdf"
+
+- title: "Evaluating and optimizing network sampling designs: Decision theory and information theory perspectives"
+  authors: "S Lunagómez, M Papamichalis, PJ Wolfe, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1811.07829, 2018"
+  year: 2018
+  cites: 4
+  scholar: "17964526123088921155"
+  pdf: "tr023_LunagomezPapamichalisWolfeAiroldi_2018.pdf"
+
+- title: "Estimating Causal Effects on Social Networks"
+  authors: "L Forastiere, F Mealli, A Wu, EM Airoldi"
+  venue: "IEEE International Conference on Data Science and Advanced Analytics (DSAA)"
+  details: "60-69, 2018"
+  year: 2018
+  cites: 4
+  scholar: "8665239124329651347"
+  pdf: "r104_ForastiereMealliWuAiroldi_2018.pdf"
+
+- title: "Refining cellular pathway models using an ensemble of heterogeneous data sources"
+  authors: "A Franks, F Markowetz, E Airoldi"
+  venue: "Annals of Applied Statistics"
+  details: "12 (3), 1361-1384, 2018"
+  year: 2018
+  cites: 3
+  scholar: "684799082732248826"
+  pdf: "r100_FranksMArkowetzAiroldi_2018.pdf"
+  appendix: "/files/appendices/r100_FranksMArkowetzAiroldi_2018_appendix.pdf"
+
+- title: "Post-transcriptional regulation across human tissues"
+  authors: "A Franks, E Airoldi, N Slavov"
+  venue: "PLoS Computational Biology"
+  details: "13 (5), e1005535, 2017"
+  year: 2017
+  cites: 315
+  scholar: "8753971361539186283"
+  pdf: "r094_FranksAiroldiSlavov_2017.pdf"
+  appendix: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005535#section5"
+
+- title: "Asymptotic and finite-sample properties of estimators based on stochastic gradients"
+  authors: "P Toulis, EM Airoldi"
+  venue: "Annals of Statistics"
+  details: "45 (4), 1694-1727, 2017"
+  year: 2017
+  cites: 265
+  scholar: "13390595757849555463"
+  pdf: "r091_ToulisAiroldi_2017.pdf"
+  appendix: "/files/appendices/r091_ToulisAiroldi_2017_appendix.pdf"
+
+- title: "Detecting network effects: Randomizing over randomized experiments"
+  authors: "M Saveski, J Pouget-Abadie, G Saint-Jacques, W Duan, S Ghosh, Y Xu et al."
+  venue: "ACM International Conference on Knowledge Discovery and Data Mining (KDD)"
+  details: "23, 1027-1035, 2017"
+  year: 2017
+  cites: 145
+  scholar: "15854446887135499829"
+  pdf: "r096_SaveskyPougetAbadieSaintJaques-GhoshXuAiroldi_2017.pdf"
+
+- title: "Elements of estimation theory for causal effects in the presence of network interference"
+  authors: "DL Sussman, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1702.03578, 2017"
+  year: 2017
+  cites: 117
+  scholar: "1970279261374805724"
+  pdf: "tr017_SussmanAiroldi_2017.pdf"
+
+- title: "Exploiting social influence to magnify population-level behaviour change in maternal and child health: Study protocol for a randomised controlled trial of network targeting algorithms in rural Honduras"
+  authors: "HB Shakya, D Stafford, DA Hughes, T Keegan, R Negron, J Broome et al."
+  venue: "BMJ Open"
+  details: "7 (3), e012996, 2017"
+  year: 2017
+  cites: 77
+  scholar: "5367512197097160516"
+  pdf: "r092_Shakya-AiroldiFowlerChristakis_2017.pdf"
+  appendix: "/files/appendices/r092_Shakya-AiroldiFowlerChristakis_2017_appendix.pdf"
+
+- title: "Geometric representations of random hypergraphs"
+  authors: "S Lunagómez, S Mukherjee, RL Wolpert, EM Airoldi"
+  venue: "Journal of the American Statistical Association"
+  details: "112 (517), 363-383, 2017"
+  year: 2017
+  cites: 30
+  scholar: "5728552588815196221"
+  pdf: "r093_LunagomezMukherjeeWolpertAiroldi_2017.pdf"
+
+- title: "SLANTS: Sequential adaptive nonlinear modeling of time series"
+  authors: "Q Han, J Ding, E Airoldi, V Tarokh"
+  venue: "IEEE Transactions on Signal Processing"
+  details: "65 (19), 4994-5005, 2017"
+  year: 2017
+  cites: 16
+  scholar: "17712820819655983897"
+  pdf: "r095_HanDingAiroldiTarokh_2017.pdf"
+  appendix: "https://ieeexplore.ieee.org/document/7950945/media#media"
+
+- title: "Modeling nonlinearity in multi-dimensional dependent data"
+  authors: "Q Han, J Ding, E Airoldi, V Tarokh"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP)"
+  details: "206-210, 2017"
+  year: 2017
+  cites: 2
+  scholar: "10767434299555846447"
+  pdf: "r097_HanDingAiroldiTarokh_2017.pdf"
+
+- title: "The effective estimand"
+  authors: "A D’Amour, EM Airoldi"
+  venue: ""
+  details: "2017"
+  year: 2017
+  cites: 2
+  scholar: "2287947726618044302"
+  pdf: "tr018_DAmourAiroldi_2017.pdf"
+
+- title: "Causal inference for dyadic outcomes in social network analysis"
+  authors: "AN D’Amour, EM Airoldi"
+  venue: ""
+  details: "2017"
+  year: 2017
+  cites: 2
+  scholar: "5568981270492002758"
+  pdf: "tr019_DamourAiroldi_2017.pdf"
+
+- title: "Bias reduction of peer influence effects with latent coordinates and community membership"
+  authors: "D Rajchwald, N Markuzon, E Airoldi"
+  venue: "IEEE International Conference on Big Data (Big Data)"
+  details: "3098-3103, 2017"
+  year: 2017
+  cites: 1
+  scholar: "3869457535489675722"
+  pdf: "r098_RajchwaldMarkuzonAiroldi_2017.pdf"
+
+- title: "The strength of weak ties: Causal evidence using people-you-may-know randomizations"
+  authors: "G Saint-Jacques, S Aral, E Brynjolfsson, Y Xu, EM Airoldi"
+  venue: "Workshop on Information Systems and Economics (WISE)"
+  details: "2017"
+  year: 2017
+  cites: 0
+  scholar: "4155769066729851703"
+  pdf: "r099_SaintJacques-AralBrynjolfssonXuAiroldi_2017.pdf"
+
+- title: "Statistical Network Analysis with igraph"
+  authors: "G Csárdi, T Nepusz, EM Airoldi"
+  venue: "Springer"
+  details: "2016"
+  year: 2016
+  cites: 18360
+  scholar: "14509191855217395356"
+  link: "/igraphbook/"
+  pdf: "/igraphbook/igraphbook.pdf"
+
+- title: "Guidelines for the use and interpretation of assays for monitoring autophagy"
+  authors: "DJ Klionsky, K Abdelmohsen, A Abe, MJ Abedin, H Abeliovich et al."
+  venue: "Autophagy"
+  details: "12 (1), 1-222, 2016"
+  year: 2016
+  cites: 16296
+  scholar: "17682535671418554231"
+  pdf: "b004_KlionskyEtal_2016.pdf"
+
+- title: "A model of text for experimentation in the social sciences"
+  authors: "ME Roberts, BM Stewart, EM Airoldi"
+  venue: "Journal of the American Statistical Association"
+  details: "111 (515), 988-1003, 2016"
+  year: 2016
+  cites: 1210
+  scholar: "14460198190243266546"
+  pdf: "r087_RobertsStewartAiroldi_2016.pdf"
+  appendix: "/files/appendices/r087_RobertsStewartAiroldi_2016_appendix.pdf"
+
+- title: "Defining the essential function of yeast Hsf1 reveals a compact transcriptional program for maintaining eukaryotic proteostasis"
+  authors: "EJ Solís, JP Pandey, X Zheng, DX Jin, PB Gupta, EM Airoldi, D Pincus et al."
+  venue: "Molecular Cell"
+  details: "63, 60-71, 2016"
+  year: 2016
+  cites: 274
+  scholar: "17329757732133474123"
+  pdf: "r084_Solis-AiroldiPincusDenic_2016.pdf"
+  appendix: "/files/appendices/r084_Solis-AiroldiPincusDenic_2016_appendix.pdf"
+
+- title: "Improving and evaluating topic models and other models of text (with discussion)"
+  authors: "EM Airoldi, JM Bischof"
+  venue: "Journal of the American Statistical Association"
+  details: "111 (516), 1381-1403, 2016"
+  year: 2016
+  cites: 253
+  scholar: "2110777907859572278"
+  pdf: "r090_AiroldiBischof_2016.pdf"
+
+- title: "Assessing the impact of granular privacy controls on content sharing and disclosure on Facebook"
+  authors: "H Cavusoglu, TQ Phan, H Cavusoglu, EM Airoldi"
+  venue: "Information Systems Research"
+  details: "27 (4), 848–879, 2016"
+  year: 2016
+  cites: 152
+  scholar: "16200658936983939538"
+  pdf: "r089_CavusogluCavusogluPhanAiroldi_2016.pdf"
+  appendix: "https://pubsonline.informs.org/doi/suppl/10.1287/isre.2016.0672"
+
+- title: "Towards stability and optimality in stochastic gradient descent"
+  authors: "P Toulis, D Tran, EM Airoldi"
+  venue: "Artificial Intelligence and Statistics (AISTATS)"
+  details: "51, 1290–1298, 2016"
+  year: 2016
+  cites: 94
+  scholar: "4793015983892394879"
+  pdf: "r083_ToulisTranAiroldi_2016.pdf"
+  appendix: "/files/appendices/r083_ToulisTranAiroldi_2016_appendix.pdf"
+
+- title: "Steady-state and dynamic gene expression programs in Saccharomyces cerevisiae in response to variation in environmental nitrogen"
+  authors: "EM Airoldi, D Miller, R Athanasiadou, N Brandt, F Abdul-Rahman et al."
+  venue: "Molecular Biology of the Cell"
+  details: "27 (8), 1383-1396, 2016"
+  year: 2016
+  cites: 41
+  scholar: "17624092024261021165"
+  pdf: "r082_Airoldi-Hashimoto-Gresham_2016.pdf"
+  appendix: "https://www.molbiolcell.org/doi/suppl/10.1091/mbc.E14-05-1013"
+
+- title: "A computational approach to map nucleosome positions and alternative chromatin states with base pair resolution"
+  authors: "X Zhou, AW Blocker, EM Airoldi, EK O'Shea"
+  venue: "eLife"
+  details: "5, e16970, 2016"
+  year: 2016
+  cites: 36
+  scholar: "11466553444965480665"
+  pdf: "r086_ZhouBlockerAiroldiOShea_2016.pdf"
+  appendix: "https://elifesciences.org/articles/16970/figures#files"
+
+- title: "Misspecification, sparsity, and superpopulation inference for sparse social networks"
+  authors: "A D’Amour, E Airoldi"
+  venue: ""
+  details: "2016"
+  year: 2016
+  cites: 7
+  scholar: "14088858258351181577"
+  pdf: "tr015_DAmourAiroldi_2016.pdf"
+
+- title: "Sharp total variation bounds for finitely exchangeable arrays"
+  authors: "A Volfovsky, EM Airoldi"
+  venue: "Statistics & Probability Letters"
+  details: "114, 54-59, 2016"
+  year: 2016
+  cites: 7
+  scholar: "7936075614008762164"
+  pdf: "r085_VolfovskyAiroldi_2016.pdf"
+
+- title: "Stochastic gradient methods for principled estimation with large datasets"
+  authors: "P Toulis, EM Airoldi"
+  venue: "Handbook of Big Data"
+  details: "241-265, 2016"
+  year: 2016
+  cites: 4
+  scholar: "2764178049721186957"
+  pdf: "r080_ToulisAiroldi_2015.pdf"
+
+- title: "Observational studies with unknown time of treatment"
+  authors: "GW Basse, A Volfovsky, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1601.04083, 2016"
+  year: 2016
+  cites: 3
+  scholar: "11218871057378809222"
+  pdf: "tr016_BasseVolfovskyAiroldi_2016.pdf"
+
+- title: "Template-based models for genome-wide analysis of next-generation sequencing data at base-pair resolution"
+  authors: "AW Blocker, EM Airoldi"
+  venue: "Journal of the American Statistical Association"
+  details: "111 (515), 967-987, 2016"
+  year: 2016
+  cites: 1
+  scholar: "9926720750038961116"
+  pdf: "r088_BlockerAiroldi_2016.pdf"
+  appendix: "/files/appendices/r088_BlockerAiroldi_2016_appendix.pdf"
+
+- title: "R package ‘sgd’"
+  authors: "JL Kim, D Tran, P Toulis, T Lian, Y Kuang, E Airoldi"
+  venue: "CRAN"
+  details: "2016"
+  year: 2016
+  cites: 0
+  scholar: "1725057512618766803"
+  pdf: "oss003_TranToulisAiroldi_2016.pdf"
+
+- title: "Privacy Tools project response to Common Rule Notice of Proposed Rule Making"
+  authors: "A Wood, E Airoldi, M Altman, Y de Montandre, U Gasser, D O'Brien et al."
+  venue: "Comment on the Department of Health and Human Services (HHS) Proposed Rules"
+  details: "HHS-OPHS-2015-0008, 2016"
+  year: 2016
+  cites: 0
+  scholar: ""
+  pdf: "r081_WoodAiroldiAltman-GasserOBrienVadhan_2016.pdf"
+
+- title: "Reversible, specific, active aggregates of endogenous proteins assemble upon heat stress"
+  authors: "EWJ Wallace, JL Kear-Scott, EV Pilipenko, MH Schwartz, PR Laskowski et al."
+  venue: "Cell"
+  details: "162 (6), 1286-1298, 2015"
+  year: 2015
+  cites: 640
+  scholar: "10192993044212369363"
+  pdf: "r078_Wallace-AiroldiPanBudnikDrummond_2015.pdf"
+  appendix: "/files/appendices/r078_Wallace-AiroldiPanBudnikDrummond_2015_appendix.pdf"
+
+- title: "Differential stoichiometry among core ribosomal proteins"
+  authors: "N Slavov, S Semrau, EM Airoldi, B Budnik, A van Oudenaarden"
+  venue: "Cell Reports"
+  details: "13 (5), 865-873, 2015"
+  year: 2015
+  cites: 261
+  scholar: "10976384694239052458"
+  pdf: "r079_Slavov-AiroldibudnikVanOudenaarden_2015.pdf"
+  appendix: "/files/appendices/r079_Slavov-AiroldibudnikVanOudenaarden_2015_appendix.pdf"
+
+- title: "Accounting for experimental noise reveals that mRNA levels, amplified by post-transcriptional processes, largely determine steady-state protein levels in yeast"
+  authors: "G Csárdi, A Franks, DS Choi, EM Airoldi, DA Drummond"
+  venue: "PLoS Genetics"
+  details: "11 (5), e1005206, 2015"
+  year: 2015
+  cites: 256
+  scholar: "7105239590127778492"
+  pdf: "r071_CsardiFranksChoiAiroldiDrummond_2015.pdf"
+  appendix: "https://journals.plos.org/plosgenetics/article?id=10.1371/journal.pgen.1005206#section5"
+
+- title: "Quantitative visualization of alternative exon expression from RNA-seq data"
+  authors: "Y Katz, ET Wang, J Silterra, S Schwartz, B Wong, H Thorvaldsdóttir et al."
+  venue: "Bioinformatics"
+  details: "31 (14), 2400-2402, 2015"
+  year: 2015
+  cites: 255
+  scholar: "8942411330736443129"
+  pdf: "r077_KatzWang-MesirovAiroldiBurge_2015.pdf"
+  appendix: "https://academic.oup.com/bioinformatics/article/31/14/2400/254271#supplementary-data"
+
+- title: "Consistent estimation of dynamic and multi-layer block models"
+  authors: "Q Han, KS Xu, EM Airoldi"
+  venue: "International Conference on Machine Learning (ICML)"
+  details: "32, 1511-1520, 2015"
+  year: 2015
+  cites: 229
+  scholar: "814888679165317437"
+  pdf: "r076_HanXuAiroldi_2014.pdf"
+
+- title: "A natural experiment of social network formation and dynamics"
+  authors: "TQ Phan, EM Airoldi"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "112 (21), 6595-6600, 2015"
+  year: 2015
+  cites: 190
+  scholar: "10880646633667612162"
+  pdf: "r072_PhanAiroldi_2015.pdf"
+  appendix: "/files/appendices/r072_PhanAiroldi_2015_appendix.pdf"
+
+- title: "Copula variational inference"
+  authors: "D Tran, DM Blei, EM Airoldi"
+  venue: "Advances in Neural Information Processing Systems (NIPS)"
+  details: "28, 2015"
+  year: 2015
+  cites: 139
+  scholar: "6696070941096793544"
+  pdf: "r073_TranBleiAiroldi_2015.pdf"
+  appendix: "https://papers.nips.cc/paper_files/paper/2015/file/e4dd5528f7596dcdf871aa55cfccc53c-Supplemental.zip"
+
+- title: "Predicting traffic volumes and estimating the effects of shocks in massive transportation systems"
+  authors: "R Silva, SM Kang, EM Airoldi"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "112 (18), 5643-5648, 2015"
+  year: 2015
+  cites: 138
+  scholar: "5291335117836740974"
+  pdf: "r070_SilvaKangAiroldi_2015.pdf"
+  appendix: "/files/appendices/r070_SilvaKangAiroldi_2015_appendix.pdf"
+
+- title: "Scalable estimation strategies based on stochastic approximations: Classical results and new insights"
+  authors: "P Toulis, EM Airoldi"
+  venue: "Statistics and Computing"
+  details: "25 (4), 781-795, 2015"
+  year: 2015
+  cites: 69
+  scholar: "5297945094941520292"
+  pdf: "r075_ToulisAiroldi_2015.pdf"
+
+- title: "Causal inference for ordinal outcomes"
+  authors: "A Volfovsky, EM Airoldi, DB Rubin"
+  venue: "arXiv preprint"
+  details: "1501.01234, 2015"
+  year: 2015
+  cites: 32
+  scholar: "17325595324575178356"
+  pdf: "tr012_VolfovskyAiroldiRubin_2015.pdf"
+
+- title: "Stochastic gradient descent methods for estimation with large data sets"
+  authors: "D Tran, P Toulis, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1509.06459, 2015"
+  year: 2015
+  cites: 31
+  scholar: "8710125117469652675"
+  pdf: "tr014_TranToulisAiroldi_2015.pdf"
+
+- title: "Estimating a structured covariance matrix from multilab measurements in high-throughput biology"
+  authors: "AM Franks, G Csárdi, DA Drummond, EM Airoldi"
+  venue: "Journal of the American Statistical Association"
+  details: "110 (509), 27-44, 2015"
+  year: 2015
+  cites: 15
+  scholar: "8723438843135278887"
+  pdf: "r068_FranksCsardiDrummondAiroldi_2015.pdf"
+
+- title: "A multivariate computational method to analyze high-content RNAi screening data"
+  authors: "J Rameseder, K Krismer, Y Dayma, T Ehrenberger, MK Hwang et al."
+  venue: "Journal of Biomolecular Screening"
+  details: "20 (8), 985–997, 2015"
+  year: 2015
+  cites: 14
+  scholar: "11687572627960930461"
+  pdf: "r069_Rameseder-AiroldiFloydYaffe_2015.pdf"
+  appendix: "/files/appendices/r069_Rameseder-AiroldiFloydYaffe_2015_appendix.pdf"
+
+- title: "Analyzing the co-evolution of network structure and content generation in online social networks"
+  authors: "P Bhattacharya, TQ Phan, EM Airoldi"
+  venue: "European Conference on Information Systems (ECIS)"
+  details: "18, 2015"
+  year: 2015
+  cites: 8
+  scholar: "5721939458501071232"
+  pdf: "r074_BhattachharyaPhanAiroldi_2015.pdf"
+
+- title: "Analyzing statistical and computational tradeoffs of estimation procedures"
+  authors: "DL Sussman, A Volfovsky, EM Airoldi"
+  venue: "arXiv preprint"
+  details: "1506.07925, 2015"
+  year: 2015
+  cites: 5
+  scholar: "4983031549895732627"
+  pdf: "tr013_SussmanVolfovskyAiroldi_2015.pdf"
+
+- title: "Species sampling priors for modeling dependence: An application to the detection of chromosomal aberrations"
+  authors: "F Bassetti, F Leisen, E Airoldi, M Guindani"
+  venue: "Nonparametric Bayesian Inference in Biostatistics"
+  details: "97-114, 2015"
+  year: 2015
+  cites: 2
+  scholar: "10148916377191606853"
+  pdf: "r067_BassettiLeisenAiroldiGuindani_2015.pdf"
+
+- title: "R package ‘networktomography’"
+  authors: "AW Blocker, P Koullick, EM Airoldi"
+  venue: "CRAN"
+  details: "2015"
+  year: 2015
+  cites: 0
+  scholar: ""
+  pdf: "oss002_BlockerKoullickAiroldi_2015.pdf"
+
+- title: "Challenges to understanding covert groups"
+  authors: "CAB Pearson, BH Singer, EM Airoldi"
+  venue: "Illuminating Dark Networks (Cambridge University Press)"
+  details: "198-213, 2015"
+  year: 2015
+  cites: 0
+  scholar: ""
+
+- title: "Handbook of Mixed Membership Models and Their Applications"
+  authors: "EM Airoldi, DM Blei, EA Erosheva, SE Fienberg"
+  venue: "Chapman & Hall/CRC"
+  details: "2014"
+  year: 2014
+  cites: 183
+  scholar: "9333978293103131397"
+
+- title: "A consistent histogram estimator for exchangeable graph models"
+  authors: "S Chan, E Airoldi"
+  venue: "International Conference on Machine Learning (ICML)"
+  details: "31, 208-216, 2014"
+  year: 2014
+  cites: 176
+  scholar: "4033775662606955201"
+  pdf: "r057_ChanAiroldi_2014.pdf"
+
+- title: "Constant growth rate can be supported by decreasing energy flux and increasing aerobic glycolysis"
+  authors: "N Slavov, BA Budnik, D Schwab, E Airoldi, A van Oudenaarden"
+  venue: "Cell Reports"
+  details: "7 (3), 705-714, 2014"
+  year: 2014
+  cites: 152
+  scholar: "6670686211497112204"
+  pdf: "r058_SlavovBudnik-AiroldiVanOudenaarden_2014.pdf"
+  appendix: "/files/appendices/r058_SlavovBudnik-AiroldiVanOudenaarden_2014_appendix.pdf"
+
+- title: "Musashi proteins are post-transcriptional regulators of the epithelial-luminal cell state"
+  authors: "Y Katz, F Li, NJ Lambert, ES Sokol, WL Tam, AW Cheng, EM Airoldi et al."
+  venue: "eLife"
+  details: "3, e03915, 2014"
+  year: 2014
+  cites: 113
+  scholar: "8289216816499339104"
+  pdf: "r060_Katz-Airoldi-JaenischBurge_2014.pdf"
+  appendix: "https://elifesciences.org/articles/03915/figures#files"
+
+- title: "Statistical analysis of stochastic gradient methods for generalized linear models"
+  authors: "P Toulis, J Rennie, EM Airoldi"
+  venue: "International Conference on Machine Learning (ICML)"
+  details: "31, 667-675, 2014"
+  year: 2014
+  cites: 113
+  scholar: "2425178013476910528"
+  pdf: "r062_ToulisAiroldiRennie_2014.pdf"
+
+- title: "Nonparametric estimation and testing of exchangeable graph models"
+  authors: "J Yang, C Han, E Airoldi"
+  venue: "Artificial Intelligence and Statistics (AISTATS)"
+  details: "1060-1067, 2014"
+  year: 2014
+  cites: 74
+  scholar: "11481844538134384137"
+  pdf: "r059_YangHanAiroldi_2014.pdf"
+
+- title: "Introduction to mixed membership models and methods"
+  authors: "EM Airoldi, DM Blei, EA Erosheva, SE Fienberg"
+  venue: "Handbook of Mixed Membership Models and Their Applications"
+  details: "3-13, 2014"
+  year: 2014
+  cites: 60
+  scholar: "10206639947180152178"
+  pdf: "r065_AiroldiBleiFienbergErosheva_2014.pdf"
+
+- title: "Generalized species sampling priors with latent beta reinforcements"
+  authors: "EM Airoldi, T Costa, F Bassetti, F Leisen, M Guindani"
+  venue: "Journal of the American Statistical Association"
+  details: "109 (508), 1466-1480, 2014"
+  year: 2014
+  cites: 43
+  scholar: "17610545206553507726"
+  pdf: "r063_AiroldiCostaBassettiLeisenGuindani_2014.pdf"
+  appendix: "/files/appendices/r063_AiroldiCostaBassettiLeisenGuindani_2014_appendix.pdf"
+
+- title: "Implicit temporal differences"
+  authors: "A Tamar, P Toulis, S Mannor, EM Airoldi"
+  venue: "NIPS Reinforcement Learning Workshop"
+  details: "2014"
+  year: 2014
+  cites: 14
+  scholar: "1856447231606910886"
+  pdf: "r064_TamarToulisMannorAiroldi_2014.pdf"
+
+- title: "Learning modular structures from network data and node variables"
+  authors: "E Azizi, EM Airoldi, JE Galagan"
+  venue: "International Conference on Machine Learning (ICML)"
+  details: "31, 1440-1448, 2014"
+  year: 2014
+  cites: 13
+  scholar: "14400926028724261978"
+  pdf: "r061_AziziAiroldiGalagan_2014.pdf"
+
+- title: "Systems and methods for estimation and application of causal peer influence effects"
+  authors: "EM Airoldi"
+  venue: "US Patent App."
+  details: "14/323,305, 2014"
+  year: 2014
+  cites: 10
+  scholar: "4535067587650606913"
+  pdf: "p001_Airoldi_2014.pdf"
+
+- title: "Bayesian inference from non-ignorable network sampling designs"
+  authors: "S Lunagómez, E Airoldi"
+  venue: "arXiv preprint"
+  details: "1401.4718, 2014"
+  year: 2014
+  cites: 6
+  scholar: "1886093893985887528"
+  pdf: "tr011_LunagomezAiroldi_2014.pdf"
+
+- title: "Robust estimation of topic summaries leveraging word frequency and exclusivity"
+  authors: "JM Bischof, EM Airoldi"
+  venue: "Handbook of Mixed Membership Models and Their Applications"
+  details: "275-302, 2014"
+  year: 2014
+  cites: 0
+  scholar: ""
+  pdf: "r066_BischofAiroldi_2014.pdf"
+
+- title: "The emerging area of statistical network analysis"
+  authors: "EM Airoldi"
+  venue: "Annual Review of Statistics and Its Application"
+  details: "2 (1), 2014"
+  year: 2014
+  cites: 0
+  scholar: ""
+
+- title: "The structural topic model and applied social science"
+  authors: "ME Roberts, BM Stewart, D Tingley, EM Airoldi"
+  venue: "NIPS Workshop on Topic Models: Computation, Application, and Evaluation"
+  details: "4, 1-20, 2013"
+  year: 2013
+  cites: 3571
+  scholar: "3802711047959610170"
+  pdf: "r055_RobertsStewartTingleyAiroldi_2013.pdf"
+
+- title: "Stochastic blockmodel approximation of a graphon: Theory and consistent estimation"
+  authors: "EM Airoldi, TB Costa, SH Chan"
+  venue: "Advances in Neural Information Processing Systems (NIPS)"
+  details: "26, 692-700, 2013"
+  year: 2013
+  cites: 286
+  scholar: "17863584100588032498"
+  pdf: "r053_AiroldiCostaChan_2013.pdf"
+  appendix: "/files/appendices/r053_AiroldiCostaChan_2013_appendix.pdf"
+
+- title: "Estimating selection on synonymous codon usage from noisy experimental data"
+  authors: "EWJ Wallace, EM Airoldi, DA Drummond"
+  venue: "Molecular Biology and Evolution"
+  details: "30 (6), 1438-1453, 2013"
+  year: 2013
+  cites: 55
+  scholar: "15956113829526009776"
+  pdf: "r050_WallaceAiroldiDrummond_2013.pdf"
+  appendix: "/files/appendices/r050_WallaceAiroldiDrummond_2013_appendix.pdf"
+  code: "/files/pubs/r050_src.zip"
+
+- title: "Estimating latent processes on a network from indirect measurements"
+  authors: "EM Airoldi, AW Blocker"
+  venue: "Journal of the American Statistical Association"
+  details: "108 (501), 149-164, 2013"
+  year: 2013
+  cites: 45
+  scholar: "16947914943079556856"
+  pdf: "r049_AiroldiBlocker_2013.pdf"
+  appendix: "/files/appendices/r049_AiroldiBlocker_2013_appendix.pdf"
+
+- title: "Multi-way blockmodels for analyzing coordinated high-dimensional responses"
+  authors: "EM Airoldi, X Wang, X Lin"
+  venue: "Annals of Applied Statistics"
+  details: "7 (4), 2431-2457, 2013"
+  year: 2013
+  cites: 21
+  scholar: "16721232694568569706"
+  pdf: "r056_AiroldiWangLin_2013.pdf"
+  appendix: "/files/appendices/r056_AiroldiWangLin_2013_appendix.pdf"
+
+- title: "Quantifying condition-dependent intracellular protein levels enables high-precision fitness estimates"
+  authors: "KA Geiler-Samerotte, T Hashimoto, MF Dion, BA Budnik, EM Airoldi et al."
+  venue: "PLoS ONE"
+  details: "8 (9), e75320, 2013"
+  year: 2013
+  cites: 15
+  scholar: "13180815328611527210"
+  pdf: "r051_GeilerSamerotte-AiroldiDrummond_2013.pdf"
+  appendix: "https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0075320#section5"
+
+- title: "Inference of network summary statistics through network denoising"
+  authors: "P Balachandran, E Airoldi, E Kolaczyk"
+  venue: "arXiv preprint"
+  details: "1310.0423, 2013"
+  year: 2013
+  cites: 13
+  scholar: "7597604370507955943"
+  pdf: "tr010_BalachandranAiroldiKolaczyk_2013.pdf"
+
+- title: "Estimation of exchangeable graph models by stochastic blockmodel approximation"
+  authors: "SH Chan, TB Costa, EM Airoldi"
+  venue: "IEEE Global Conference on Signal and Information Processing (GlobalSIP)"
+  details: "293-296, 2013"
+  year: 2013
+  cites: 8
+  scholar: "1511609053334967311"
+  pdf: "r054_ChanCostaAiroldi_2013.pdf"
+
+- title: "Stephen E. Fienberg's contributions to categorical data analysis and the social sciences"
+  authors: "EM Airoldi"
+  venue: "CHANCE"
+  details: "26 (4), 12-14, 2013"
+  year: 2013
+  cites: 0
+  scholar: ""
+  pdf: "r052_Airoldi_2013.pdf"
+
+- title: "R package ‘tpe’"
+  authors: "AD Shieh, TB Hashimoto, EM Airoldi"
+  venue: "CRAN"
+  details: "2013"
+  year: 2013
+  cites: 0
+  scholar: ""
+  pdf: "oss001_ShiehHAshimotoAiroldi_2013.pdf"
+
+- title: "Discussion of \"How to find an appropriate clustering for mixed-type variables with application to socio-economic stratification\" by Hennig and Liao"
+  authors: "A Feller, EM Airoldi"
+  venue: "Journal of the Royal Statistical Society: Series C (Applied Statistics)"
+  details: "62 (3), 347-349, 2013"
+  year: 2013
+  cites: 0
+  scholar: ""
+  pdf: "r048_FellerAiroldi_2013.pdf"
+
+- title: "Summarizing topical content with word frequency and exclusivity"
+  authors: "J Bischof, EM Airoldi"
+  venue: "International Conference on Machine Learning (ICML)"
+  details: "29, 2012"
+  year: 2012
+  cites: 481
+  scholar: "14274058927536003404"
+  pdf: "r043_BischofAiroldi_2012.pdf"
+
+- title: "Stochastic blockmodels with a growing number of classes"
+  authors: "DS Choi, PJ Wolfe, EM Airoldi"
+  venue: "Biometrika"
+  details: "99 (2), 273-284, 2012"
+  year: 2012
+  cites: 325
+  scholar: "13950861167333159669"
+  pdf: "r046_ChoiWolfeAiroldi_2012.pdf"
+  appendix: "https://academic.oup.com/biomet/article/99/2/273/304357#supplementary-data"
+
+- title: "Graphlet decomposition of a weighted network"
+  authors: "H Azari Soufiani, EM Airoldi"
+  venue: "Artificial Intelligence and Statistics (AISTATS)"
+  details: "54-63, 2012"
+  year: 2012
+  cites: 63
+  scholar: "8560557657970255757"
+  pdf: "r044_AzariAiroldi_2012.pdf"
+
+- title: "A conserved cell growth cycle can account for the environmental stress responses of divergent eukaryotes"
+  authors: "N Slavov, EM Airoldi, A van Oudenaarden, D Botstein"
+  venue: "Molecular Biology of the Cell"
+  details: "23 (10), 1986-1997, 2012"
+  year: 2012
+  cites: 62
+  scholar: "17703504699309845475"
+  pdf: "r045_SlavovAiroldiVanOudenaardenBotstein_2012.pdf"
+
+- title: "Causal estimation of peer influence effects"
+  authors: "E Kao, P Toulis, EM Airoldi, DB Rubin"
+  venue: "NIPS Workshop on Social Network and Social Media Analysis"
+  details: "2012"
+  year: 2012
+  cites: 19
+  scholar: "9528119121763670396"
+  pdf: "r047_KaoToulisAiroldiRubin_2012.pdf"
+
+- title: "Network sampling and classification: An investigation of network model representations"
+  authors: "EM Airoldi, X Bai, KM Carley"
+  venue: "Decision Support Systems"
+  details: "51 (3), 506-518, 2011"
+  year: 2011
+  cites: 65
+  scholar: "4501202489704428695"
+  pdf: "r039_AiroldiBaiCarley_2011.pdf"
+
+- title: "Tree preserving embedding"
+  authors: "AD Shieh, TB Hashimoto, EM Airoldi"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "108 (41), 16916-16921, 2011"
+  year: 2011
+  cites: 33
+  scholar: "10563004275372809643"
+  pdf: "r042_ShiehHashimotoAiroldi_2011.pdf"
+  appendix: "/files/appendices/r042_ShiehHashimotoAiroldi_2011_appendix.pdf"
+
+- title: "An entropy approach to disclosure risk assessment: Lessons from real applications and simulated domains"
+  authors: "EM Airoldi, X Bai, BA Malin"
+  venue: "Decision Support Systems"
+  details: "51 (1), 10-20, 2011"
+  year: 2011
+  cites: 33
+  scholar: "9376096532821668642"
+  pdf: "r037_AiroldiBaiMalin_2011.pdf"
+
+- title: "Confidence sets for network structure"
+  authors: "EM Airoldi, DS Choi, PJ Wolfe"
+  venue: "Statistical Analysis and Data Mining: The ASA Data Science Journal"
+  details: "4 (5), 461-469, 2011"
+  year: 2011
+  cites: 24
+  scholar: "6802148983783483837"
+  pdf: "r041_AiroldiChoiWolfe_2011.pdf"
+
+- title: "Polytope samplers for inference in ill-posed inverse problems"
+  authors: "E Airoldi, B Haas"
+  venue: "Artificial Intelligence and Statistics (AISTATS)"
+  details: "110-118, 2011"
+  year: 2011
+  cites: 15
+  scholar: "6803930754178446830"
+  pdf: "r036_AiroldiHaas_2011.pdf"
+  appendix: "/files/appendices/r036_AiroldiHaas_2011_appendix.pdf"
+
+- title: "Small sets of interacting proteins suggest functional linkage mechanisms via Bayesian analogical reasoning"
+  authors: "EM Airoldi, KA Heller, R Silva"
+  venue: "Bioinformatics"
+  details: "27 (13), i374-i382, 2011"
+  year: 2011
+  cites: 6
+  scholar: "11375020299025099403"
+  pdf: "r040_AiroldiHellerSilva_2011.pdf"
+
+- title: "Deconvolution of mixing time series on a graph"
+  authors: "AW Blocker, EM Airoldi"
+  venue: "Uncertainty in Artificial Intelligence (UAI)"
+  details: "27, 51-60, 2011"
+  year: 2011
+  cites: 5
+  scholar: "2249206678776042961"
+  pdf: "r038_BlockerAiroldi_2011.pdf"
+  appendix: "/files/appendices/r038_BlockerAiroldi_2011_appendix.pdf"
+
+- title: "Analysis and design of RNA sequencing experiments for identifying isoform regulation"
+  authors: "Y Katz, ET Wang, EM Airoldi, CB Burge"
+  venue: "Nature Methods"
+  details: "7 (12), 1009-1015, 2010"
+  year: 2010
+  cites: 1716
+  scholar: "7851780695663869185"
+  pdf: "r033_KatzWangAiroldiBurge_2010.pdf"
+  appendix: "/files/appendices/r033_KatzWangAiroldiBurge_2010_appendix.pdf"
+
+- title: "A survey of statistical network models"
+  authors: "A Goldenberg, AX Zheng, SE Fienberg, EM Airoldi"
+  venue: "Foundations and Trends in Machine Learning"
+  details: "2 (2), 129-233, 2010"
+  year: 2010
+  cites: 1294
+  scholar: "4701432311480318059"
+  pdf: "b002_GoldenbergZhengFienbergAiroldi_2010.pdf"
+
+- title: "Reconceptualizing the classification of PNAS articles"
+  authors: "EM Airoldi, EA Erosheva, SE Fienberg, C Joutard, T Love, S Shringarpure"
+  venue: "Proceedings of the National Academy of Sciences"
+  details: "107 (49), 20899-20904, 2010"
+  year: 2010
+  cites: 60
+  scholar: "6414759145952864416"
+  pdf: "r034_AiroldiEtal_2010.pdf"
+  appendix: "/files/appendices/r034_AiroldiEtal_2010_appendix.pdf"
+
+- title: "Mapping dynamic histone acetylation patterns to gene expression in nanog-depleted murine embryonic stem cells"
+  authors: "F Markowetz, KW Mulder, EM Airoldi, IR Lemischka, OG Troyanskaya"
+  venue: "PLoS Computational Biology"
+  details: "6 (12), e1001034, 2010"
+  year: 2010
+  cites: 38
+  scholar: "4583708672008840770"
+  pdf: "r035_Markowetz-AiroldiLemischkaTroyanskaya_2010.pdf"
+
+- title: "Ranking relations using analogies in biological and information networks"
+  authors: "R Silva, K Heller, Z Ghahramani, EM Airoldi"
+  venue: "Annals of Applied Statistics"
+  details: "4 (2), 615-644, 2010"
+  year: 2010
+  cites: 8
+  scholar: "17417092417802615006"
+  pdf: "r032_SilvaHellerGhahramaniAiroldi_2010.pdf"
+  code: "/files/pubs/r032_src.zip"
+
+- title: "Hierarchical Bayesian mixed-membership models and latent pattern discovery"
+  authors: "EM Airoldi, SE Fienberg, C Joutard, T Love"
+  venue: "Frontiers of Statistical Decision Making and Bayesian Analysis: In Honor of James O. Berger"
+  details: "2010"
+  year: 2010
+  cites: 5
+  scholar: "14183144848316708624"
+  pdf: "r031_AiroldiFienbergJoutardLove_2010.pdf"
+
+- title: "Systems-level dynamic analyses of fate change in murine embryonic stem cells"
+  authors: "R Lu, F Markowetz, RD Unwin, JT Leek, EM Airoldi, BD MacArthur et al."
+  venue: "Nature"
+  details: "462 (7271), 358-362, 2009"
+  year: 2009
+  cites: 350
+  scholar: "4114573275173642545"
+  pdf: "r030_LuMarkowetz-Airoldi-Lemischka_2009.pdf"
+  appendix: "/files/appendices/r030_LuMarkowetz-Airoldi-Lemischka_2009_appendix.pdf"
+
+- title: "Predicting cellular growth from gene expression signatures"
+  authors: "EM Airoldi, C Huttenhower, D Gresham, C Lu, AA Caudy, MJ Dunham et al."
+  venue: "PLoS Computational Biology"
+  details: "5 (1), e1000257, 2009"
+  year: 2009
+  cites: 144
+  scholar: "10816265073935274103"
+  pdf: "r028_AiroldiHuttenhower-BotsteinTroyanskaya_2008.pdf"
+  appendix: "https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000257#section5"
+
+- title: "The exchangeable graph model"
+  authors: "EM Airoldi"
+  venue: "Harvard University, Unpublished note"
+  details: "2009"
+  year: 2009
+  cites: 5
+  scholar: "1154712948364089723"
+  pdf: "tr009_Airoldi_2009.pdf"
+
+- title: "Aneuploidy prediction and tumor classification with heterogeneous hidden conditional random fields"
+  authors: "Z Barutcuoglu, EM Airoldi, V Dumeaux, RE Schapire, OG Troyanskaya"
+  venue: "Bioinformatics"
+  details: "25 (10), 1307-1313, 2009"
+  year: 2009
+  cites: 4
+  scholar: "18330459431878252452"
+  pdf: "r029_BarutcuogluAiroldi-SchapireTroyanskaya_2009.pdf"
+  appendix: "https://academic.oup.com/bioinformatics/article/25/10/1307/269596#supplementary-data"
+
+- title: "Mixed membership stochastic blockmodels"
+  authors: "EM Airoldi, DM Blei, SE Fienberg, EP Xing"
+  venue: "Journal of Machine Learning Research"
+  details: "9 (3), 1981-2014, 2008"
+  year: 2008
+  cites: 3411
+  scholar: "15471838147151782213"
+  pdf: "r026_AiroldiBleiFienbergXing_2008.pdf"
+
+- title: "Coordination of growth rate, cell cycle, stress response, and metabolic activity in yeast"
+  authors: "MJ Brauer, C Huttenhower, EM Airoldi, R Rosenstein, JC Matese et al."
+  venue: "Molecular Biology of the Cell"
+  details: "19 (1), 352-367, 2008"
+  year: 2008
+  cites: 747
+  scholar: "8021495617129824636"
+  pdf: "r024_BrauerHuttenhowerAiroldi-Botstein_2008.pdf"
+  appendix: "https://www.molbiolcell.org/doi/suppl/10.1091/mbc.e07-08-0779"
+
+- title: "Discovery of latent patterns with hierarchical bayesian mixed-membership models and the issue of model choice"
+  authors: "CJ Joutard, EM Airoldi, TM Love"
+  venue: "Data Mining Patterns: New Methods and Applications"
+  details: "240-275, 2008"
+  year: 2008
+  cites: 43
+  scholar: "9363601362871417333"
+  pdf: "r025_AiroldiFienbergJoutardLove_2006.pdf"
+
+- title: "Network Analysis of Wikipedia"
+  authors: "R Warren, E Airoldi, D Banks"
+  venue: "Statistical Methods in e-Commerce Research"
+  details: "81-102, 2008"
+  year: 2008
+  cites: 43
+  scholar: "327975323851023670"
+  pdf: "r027_WarrenAiroldiBanks_2008.pdf"
+
+- title: "Getting started in probabilistic graphical models"
+  authors: "EM Airoldi"
+  venue: "PLoS Computational Biology"
+  details: "3 (12), e252, 2007"
+  year: 2007
+  cites: 112
+  scholar: "6347437684554227133"
+  pdf: "r023_Airoldi_2007.pdf"
+
+- title: "Statistical Network Analysis: Models, Issues, and New Directions"
+  authors: "EM Airoldi, DM Blei, SE Fienberg, A Goldenberg, EP Xing, AX Zheng"
+  venue: "Springer"
+  details: "2007"
+  year: 2007
+  cites: 34
+  scholar: "10315417009596574409"
+
+- title: "Whose ideas? Whose words? Authorship of Ronald Reagan's radio addresses"
+  authors: "EM Airoldi, SE Fienberg, KK Skinner"
+  venue: "PS: Political Science & Politics"
+  details: "40 (3), 501-506, 2007"
+  year: 2007
+  cites: 33
+  scholar: "3485263084033451833"
+  pdf: "r022_AiroldiFienbergSkinner_2007.pdf"
+
+- title: "Confidentiality preserving audits of electronic medical record access"
+  authors: "B Malin, E Airoldi"
+  venue: "Studies in Health Technology and Informatics (MedInfo)"
+  details: "129 (1), 320-324, 2007"
+  year: 2007
+  cites: 32
+  scholar: "11758334042907571213"
+  pdf: "r017_MalinAiroldi_2007.pdf"
+
+- title: "Discussion of \"Model-based clustering for social networks\" by Handcock, Raftery and Tantrum"
+  authors: "EM Airoldi"
+  venue: "Journal of the Royal Statistical Society: Series A (Statistics in Society)"
+  details: "170 (2), 330-331, 2007"
+  year: 2007
+  cites: 12
+  scholar: "12786882830295337027"
+  pdf: "r021_Airoldi_2007.pdf"
+
+- title: "Mixed membership analysis of genome-wide expression data"
+  authors: "EM Airoldi, SE Fienberg, EP Xing"
+  venue: "arXiv preprint"
+  details: "0711.2520, 2007"
+  year: 2007
+  cites: 9
+  scholar: "16842867790210951547"
+  pdf: "tr008_AiroldiFienbergXing_2007.pdf"
+
+- title: "A new machine learning classifier for high dimensional healthcare data"
+  authors: "R Padman, X Bai, EM Airoldi"
+  venue: "Studies in Health Technology and Informatics (MedInfo)"
+  details: "129, 664-668, 2007"
+  year: 2007
+  cites: 6
+  scholar: "6755765861224460764"
+  pdf: "r019_PadmanBaiAiroldi_2007.pdf"
+
+- title: "Statistical discovery of signaling pathways from an ensemble of weakly informative data sources"
+  authors: "EM Airoldi, F Markowetz, DM Blei, O Troyanskaya"
+  venue: "NIPS Workshop on Statistical Models of Networks"
+  details: "2007"
+  year: 2007
+  cites: 1
+  scholar: "11668600840099318010"
+  pdf: "r018_AiroldiMarkowetzBleiTroyanskaya_2007.pdf"
+
+- title: "A dynamic theory of social failure in isolated communities"
+  authors: "E Airoldi, D Blei, E Xing, S Fienberg"
+  venue: "NIPS Workshop on Statistical Models of Networks"
+  details: "2007"
+  year: 2007
+  cites: 0
+  scholar: ""
+  pdf: "r020_AiroldiBleiXingFienberg_2007.pdf"
+
+- title: "Mixed membership stochastic block models for relational data with application to protein-protein interactions"
+  authors: "EM Airoldi, DM Blei, SE Fienberg, EP Xing"
+  venue: "ENAR International Biometrics Society Annual Meeting"
+  details: "2006"
+  year: 2006
+  cites: 204
+  scholar: "7750830608663082314"
+  pdf: "r014_AiroldiBleiFienbergXing_2006.pdf"
+
+- title: "Who wrote Ronald Reagan's radio addresses?"
+  authors: "EM Airoldi, AG Anderson, SE Fienberg, KK Skinner"
+  venue: "Bayesian Analysis"
+  details: "1 (2), 289-319, 2006"
+  year: 2006
+  cites: 66
+  scholar: "7929897434616341385"
+  pdf: "r013_AiroldiAndersonFienbergSkinner_2006.pdf"
+
+- title: "Combining stochastic block models and mixed membership for statistical network analysis"
+  authors: "EM Airoldi, DM Blei, SE Fienberg, EP Xing"
+  venue: "ICML Workshop on Statistical Network Analysis"
+  details: "57-74, 2006"
+  year: 2006
+  cites: 34
+  scholar: "4496936939010124465"
+  pdf: "r016_AiroldiBleiFienbergXing_2006.pdf"
+
+- title: "The effects of location access behavior on re-identification risk in a distributed environment"
+  authors: "B Malin, E Airoldi"
+  venue: "International Workshop on Privacy Enhancing Technologies (PET)"
+  details: "413-429, 2006"
+  year: 2006
+  cites: 20
+  scholar: "4664864832004060006"
+  pdf: "r015_MalinAiroldi_2006.pdf"
+
+- title: "Bayesian mixed-membership models of complex and evolving networks"
+  authors: "EM Airoldi"
+  venue: "Carnegie Mellon University, School of Computer Science"
+  details: "2006"
+  year: 2006
+  cites: 16
+  scholar: "10329094356893839092"
+  pdf: "tr007_Airoldi_2006.pdf"
+
+- title: "Latent mixed-membership allocation models of relational and multivariate attribute data"
+  authors: "EM Airoldi, DM Blei, SE Fienberg, EP Xing"
+  venue: "Valencia & ISBA Joint World Meeting on Bayesian Statistics"
+  details: "2006"
+  year: 2006
+  cites: 7
+  scholar: "11317129130244755533"
+  pdf: "r012_AiroldiBleiFienbergXing_2006.pdf"
+
+- title: "Extracting names from websites containing lists of people"
+  authors: "W Gronim, E Airoldi, L Sweeney"
+  venue: "Carnegie Mellon University, Technical Report CMU-ISRI"
+  details: "2006"
+  year: 2006
+  cites: 0
+  scholar: ""
+  pdf: "tr006_GronimAiroldiSweeney_2006.pdf"
+
+- title: "Integrating utility into face de-identification"
+  authors: "R Gross, E Airoldi, B Malin, L Sweeney"
+  venue: "International Workshop on Privacy Enhancing Technologies (PET)"
+  details: "227-242, 2005"
+  year: 2005
+  cites: 240
+  scholar: "7080313055382851903"
+  pdf: "r008_GrossAiroldiMalinSweeney_2005.pdf"
+
+- title: "A network analysis model for disambiguation of names in lists"
+  authors: "B Malin, E Airoldi, KM Carley"
+  venue: "Computational & Mathematical Organization Theory"
+  details: "11 (2), 119-139, 2005"
+  year: 2005
+  cites: 105
+  scholar: "11898542480480298"
+  pdf: "r009_MalinAiroldiCarley_2005.pdf"
+
+- title: "Sampling algorithms for pure network topologies: a study on the stability and the separability of metric embeddings"
+  authors: "EM Airoldi, KM Carley"
+  venue: "ACM SIGKDD Explorations Newsletter"
+  details: "7 (2), 13-22, 2005"
+  year: 2005
+  cites: 81
+  scholar: "11529084899358774714"
+  pdf: "r011_AiroldiCarley_2005.pdf"
+
+- title: "A latent mixed membership model for relational data"
+  authors: "E Airoldi, D Blei, E Xing, S Fienberg"
+  venue: "ACM KDD International Workshop on Link Discovery"
+  details: "3, 82-89, 2005"
+  year: 2005
+  cites: 74
+  scholar: "8003511006035100849"
+  pdf: "r010_AiroldiBleiXingFienberg_2005.pdf"
+
+- title: "Bayesian methods for frequent terms in text"
+  authors: "EM Airoldi, WW Cohen, SE Fienberg"
+  venue: "Classification Society of North America and INTERFACE Annual Meetings"
+  details: "990, 991, 2005"
+  year: 2005
+  cites: 42
+  scholar: "788661879881096055"
+  pdf: "r004_AiroldiCohenFienberg_2005.pdf"
+
+- title: "On learning parsimonious models for extracting consumer opinions"
+  authors: "X Bai, R Padman, E Airoldi"
+  venue: "IEEE Annual Hawaii International Conference on System Sciences (HICSS)"
+  details: "38, 75b, 2005"
+  year: 2005
+  cites: 40
+  scholar: "1697489505379085742"
+  pdf: "r006_BaiPadmanAiroldi_2005.pdf"
+
+- title: "Configurable security protocols for multi-party data analysis with malicious participants"
+  authors: "B Malin, E Airoldi, S Edoho-Eket, Y Li"
+  venue: "IEEE International Conference on Data Engineering (ICDE)"
+  details: "21, 533-544, 2005"
+  year: 2005
+  cites: 21
+  scholar: "13814683796086911554"
+  pdf: "r007_MalinAiroldiEdohoEketLi_2005.pdf"
+
+- title: "Technologies to defeat fraudulent schemes related to email requests"
+  authors: "EM Airoldi, B Malin, L Sweeney"
+  venue: "AAAI Spring Symposium: AI Technologies for Homeland Security"
+  details: "133-135, 2005"
+  year: 2005
+  cites: 5
+  scholar: "1729593313604962082"
+  pdf: "r005_AiroldiMalinSweeney_2005.pdf"
+
+- title: "Markov blankets and meta-heuristics search: Sentiment extraction from unstructured texts"
+  authors: "E Airoldi, X Bai, R Padman"
+  venue: "International Workshop on Knowledge Discovery on the Web"
+  details: "167-187, 2004"
+  year: 2004
+  cites: 61
+  scholar: "3861040784751823376"
+  pdf: "r002_AiroldiBaiPadman_2004.pdf"
+
+- title: "Sentiment extraction from unstructured text using tabu search-enhanced markov blanket"
+  authors: "X Bai, R Padman, E Airoldi"
+  venue: "Carnegie Mellon University, Technical Report CMU-ISRI"
+  details: "4 (127), 2004"
+  year: 2004
+  cites: 50
+  scholar: "14060804609475813249"
+  pdf: "tr004_BaiPadmanAiroldi_2004.pdf"
+
+- title: "Data mining challenges for electronic safety: the case of fraudulent intent detection in e-mails"
+  authors: "E Airoldi, B Malin"
+  venue: "Workshop on Privacy and Security Aspects of Data Mining"
+  details: "57-66, 2004"
+  year: 2004
+  cites: 37
+  scholar: "9838025187418089032"
+  pdf: "r003_AiroldiMalin_2004.pdf"
+
+- title: "Recovering latent time-series from their observed sums: Network tomography with particle filters"
+  authors: "E Airoldi, C Faloutsos"
+  venue: "ACM International Conference on Knowledge Discovery and Data Mining (KDD)"
+  details: "10, 30-39, 2004"
+  year: 2004
+  cites: 23
+  scholar: "14905464665791644818"
+  pdf: "r001_AiroldiFaloutsos_2004.pdf"
+
+- title: "ScamSlam: An architecture for learning the criminal relations behind scam spam"
+  authors: "E Airoldi, B Malin"
+  venue: "Carnegie Mellon University, Technical Report CMU-ISRI"
+  details: "4 (121), 2004"
+  year: 2004
+  cites: 9
+  scholar: "3060803706879839497"
+  pdf: "tr005_MalinAiroldi_2004.pdf"
+
+- title: "Notes on the Negative Binomial distribution for word occurrences"
+  authors: "EM Airoldi"
+  venue: "Carnegie Mellon University, Unpublished note"
+  details: "2004"
+  year: 2004
+  cites: 0
+  scholar: ""
+  pdf: "tr003_Airoldi_2004.pdf"
+
+- title: "Who Wrote Ronald Reagan's Radio Addresses?"
+  authors: "EM Airoldi"
+  venue: "Carnegie Mellon University, Technical Report CMU-STAT"
+  details: "3 (789), 2003"
+  year: 2003
+  cites: 9
+  scholar: "11916845835407455972"
+  pdf: "tr002_Airoldi_2003.pdf"
+
+- title: "Advances in network tomography"
+  authors: "EM Airoldi"
+  venue: "Carnegie Mellon University, Technical Report CMU-CALD"
+  details: "3 (101), 2003"
+  year: 2003
+  cites: 6
+  scholar: "3363315757275346877"
+  pdf: "tr001_Airoldi_2003.pdf"

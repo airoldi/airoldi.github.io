@@ -1,0 +1,5 @@
+# The web appendices stay open to readers, but search engines should not list them as papers of their own.
+User-agent: *
+Disallow: /files/appendices/
+
+Sitemap: https://airoldi.github.io/sitemap.xml
